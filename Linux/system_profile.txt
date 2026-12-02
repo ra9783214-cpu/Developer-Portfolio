@@ -1,0 +1,19 @@
+# Linux System Profile
+
+**Name:** Md Rehan Ali Ansari 
+
+**University:** K.R. Mangalam University
+
+**Course:** B.Tech – Artificial Intelligence & Machine Learning
+
+**Batch:** 2025–2029
+
+## Objective
+
+To understand Linux commands, file management, directory navigation, system information, and basic shell operations.
+
+## Tools Used
+
+- Git Bash
+- Linux Commands
+- Git and GitHub

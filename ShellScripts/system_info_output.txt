@@ -1,0 +1,29 @@
+======================================
+       DEVELOPER PORTFOLIO
+======================================
+Name: Md Rehan Ali Ansari
+University: K.R. Mangalam University
+Course: B.Tech - Artificial Intelligence & Machine Learning
+Batch: 2025-2029
+GitHub: https://github.com/ra9783214-cpu
+
+========== SYSTEM INFORMATION ==========
+Current User:
+Rehan Ansari
+
+Current Directory:
+/c/Users/Rehan Ansari/OneDrive/Desktop/Developer-Portfolio/ShellScripts
+
+Date and Time:
+Wed Dec  2 22:33:55 IST 2026
+
+Operating System:
+MINGW64_NT-10.0-26200 LAPTOP-8RSU9T38 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+Disk Usage:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  118G  357G  25% /
+
+Memory Information:
+
+========== END OF REPORT ==========
