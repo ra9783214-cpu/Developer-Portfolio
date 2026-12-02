@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Rehan Ali Ansari | Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111827;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 { color: #38bdf8; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover { color: #38bdf8; }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 55px);
+            margin-bottom: 15px;
+        }
+
+        .hero span { color: #38bdf8; }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 24px;
+            background: #0284c7;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            width: fit-content;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 22px;
+            font-size: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 24px;
+            border-radius: 10px;
+            margin-bottom: 18px;
+            border: 1px solid #334155;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            border: 1px solid #38bdf8;
+            padding: 9px 16px;
+            border-radius: 20px;
+        }
+
+        .card a, .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header { flex-direction: column; }
+            nav a { margin: 0 7px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Rehan.dev</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Md Rehan Ali Ansari</span></h1>
+    <h2>AI & ML Student | Aspiring Developer</h2>
+    <p>
+        I am a B.Tech Artificial Intelligence and Machine Learning student
+        at K.R. Mangalam University. I enjoy programming, building projects
+        and learning new technologies.
+    </p>
+    <a class="btn" href="#projects">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am pursuing B.Tech in Artificial Intelligence and Machine Learning
+            at K.R. Mangalam University (2025-2029). I am developing my skills
+            in programming, web development, Linux and software development.
+            My goal is to become an AI/ML Developer.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Linux</span>
+        <span>Git & GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card">
+        <h3>Developer Portfolio</h3>
+        <p>A beginner developer ecosystem portfolio with Linux tasks,
+        Bash automation, Python API integration and a learning roadmap.</p>
+        <a href="https://github.com/ra9783214-cpu/Developer-Portfolio"
+           target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="card">
+        <h3>JavaScript Quiz Game</h3>
+        <p>An interactive quiz application built using JavaScript.</p>
+        <a href="https://github.com/ra9783214-cpu"
+           target="_blank">Visit GitHub Profile</a>
+    </div>
+
+    <div class="card">
+        <h3>Python Expense Tracker GUI</h3>
+        <p>A Python GUI project for tracking expenses.</p>
+        <a href="https://github.com/ra9783214-cpu"
+           target="_blank">Visit GitHub Profile</a>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="card">
+        <p>Let's connect and work on interesting projects.</p>
+        <p>GitHub: <a href="https://github.com/ra9783214-cpu"
+           target="_blank">github.com/ra9783214-cpu</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/rehan-abbas-a70b74317/"
+           target="_blank">My LinkedIn Profile</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Md Rehan Ali Ansari | Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
